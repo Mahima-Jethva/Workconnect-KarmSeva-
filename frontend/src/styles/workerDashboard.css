@@ -1,0 +1,91 @@
+.worker-container {
+  padding: 40px;
+  background: #f8fff9;
+  min-height: 100vh;
+}
+
+.worker-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+.worker-subtitle {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* GRID */
+.request-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.request-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.request-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TEXT */
+.request-card p {
+  margin: 5px 0;
+}
+
+/* STATUS */
+.status {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.status.pending {
+  color: orange;
+}
+
+.status.accepted {
+  color: green;
+}
+
+.status.rejected {
+  color: red;
+}
+
+/* BUTTONS */
+.btn-group {
+  margin-top: 15px;
+}
+
+.accept-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.accept-btn:hover {
+  background: #388e3c;
+}
+
+.reject-btn:hover {
+  background: #c62828;
+}

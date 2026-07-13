@@ -1,0 +1,288 @@
+/* .nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #2e7d32;
+  color: white;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+} */
+
+/* .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #2e7d32;
+  color: white;
+} */
+
+/* LEFT SIDE */
+/* .nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left h2 {
+  margin-right: 30px;
+} */
+
+/* LINKS */
+/* .nav a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+} */
+
+/* RIGHT SIDE */
+/* .nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.lang {
+  margin-right: 20px;
+  cursor: pointer;
+} */
+/* 
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #2e7d32;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+} */
+
+/* .navbar {
+  background: #2e7d32; /* green */
+  /* color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+} */ 
+
+/* .nav-links a:hover {
+  color: #c8e6c9; light green hover */
+/* }
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+} */
+
+/* Language dropdown */
+/* .lang-dropdown {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+} */
+
+/* Login button */
+/* .login-btn {
+  color: white;
+  text-decoration: none;
+} */
+
+/* Logout button */
+/* .logout-btn {
+  background: white;
+  color: #2e7d32;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #c8e6c9;
+} */
+
+/* .navbar {
+  background: #f8f9f5;   /* ✅ light cream */
+  /* color: #2e7d32;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  border-bottom: 1px solid #e0e0e0;
+} */ 
+
+/* Logo */
+/* .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2e7d32;
+} */
+
+/* Center links */
+/* .nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #2e7d32;   ✅ green on hover */
+/* } */
+
+/* Right section */
+/* .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+} */
+
+/* Language dropdown */
+/* .lang-dropdown {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: white;
+} */
+
+/* Login */
+/* .login-btn {
+  color: #333;
+  text-decoration: none;
+}
+
+.login-btn:hover {
+  color: #2e7d32;
+} */
+
+/* Logout */
+/* .logout-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #1b5e20;
+} */
+
+.navbar {
+  display: flex !important;
+  justify-content: space-between !important;
+}
+
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #ccdbd3;
+} */
+
+.navbar {
+  height: 60px;
+  background: #ffffff;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 40px;
+  border-bottom: 1px solid #eee;
+}
+
+/* sections */
+.logo {
+  color: #2e7d32;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* DROPDOWN */
+.nav-right select {
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* links */
+.nav-links a {
+  text-decoration: none;
+  color: black;
+}
+
+
+/* LOGOUT BUTTON */
+.logout-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #c62828;
+}

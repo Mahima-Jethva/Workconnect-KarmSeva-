@@ -1,0 +1,180 @@
+/* Full page */
+/* .admin-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f9b0f, #2ecc71);
+} */
+
+/* Card */
+/* .admin-box {
+  background: white;
+  padding: 40px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+  text-align: center;
+} */
+
+/* Heading */
+/* .admin-box h2 {
+  margin-bottom: 20px;
+  color: #0f9b0f;
+} */
+
+/* Inputs */
+/* .admin-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.admin-box input:focus {
+  border-color: #2ecc71;
+} */
+
+/* Button */
+/* .admin-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #2ecc71;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-box button:hover {
+  background: #27ae60;
+} */
+
+/* Full page background */
+/* .admin-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #134e5e, #71b280);
+} */
+
+/* Card */
+/* .admin-box {
+  background: white;
+  padding: 40px;
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+} */
+
+/* Heading */
+/* .admin-box h2 {
+  margin-bottom: 5px;
+  color: #134e5e;
+} */
+
+/* Subtitle */
+/* .subtitle {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 20px;
+} */
+
+/* Inputs */
+/* .admin-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.admin-box input:focus {
+  border-color: #71b280;
+  box-shadow: 0 0 5px rgba(113,178,128,0.5);
+} */
+
+/* Button */
+/* .admin-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #134e5e;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-box button:hover {
+  background: #0f3c47;
+} */
+
+/* FULL PAGE CENTER */
+.admin-login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(to right, #e6f4ea, #f5fdf7);
+}
+
+/* LOGIN BOX */
+.admin-login-box {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* TITLE */
+.admin-login-box h2 {
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+/* INPUTS */
+.admin-login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* BUTTON */
+.admin-login-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-login-box button:hover {
+  background: #388e3c;
+}

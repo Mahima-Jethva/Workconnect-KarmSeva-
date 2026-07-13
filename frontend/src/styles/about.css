@@ -1,0 +1,140 @@
+/* HERO */
+/* .about-hero {
+  background: #f8f9f5;
+  text-align: center;
+  padding: 80px 20px;
+} */
+body {
+  margin: 0;
+  padding: 0;
+}
+.about-hero {
+  background: #ccdbd3;
+  text-align: center;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center; 
+}
+
+.about-hero h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* CONTENT */
+.about-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* BOX */
+.about-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.about-box:hover {
+  transform: translateY(-5px);
+}
+
+.about-box h2 {
+  color: #4CAF50;   /* 🔥 same green */
+  margin-bottom: 10px;
+}
+
+.about-box ul {
+  padding-left: 15px;
+}
+
+.about-box li {
+  margin-bottom: 8px;
+}
+
+/* HERO
+.about-hero {
+  background: #f8f9f5;
+  text-align: center;
+  padding: 70px 20px;
+} */
+
+
+/* MISSION */
+.mission {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.mission-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.mission-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  /* ❌ NO HOVER */
+}
+
+/* VERIFICATION */
+.verification {
+  background: #f8f9f5;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.step {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+}
+
+.step h3 {
+  background: #66bb6a;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin: auto;
+  line-height: 35px;
+}
+
+/* PRIVACY */
+.privacy {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #eee;
+}
